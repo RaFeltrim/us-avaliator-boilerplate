@@ -1,0 +1,26 @@
+[
+  {
+    "id": "learning-session-reminder",
+    "title": "Learning session reminder",
+    "domain": "Education",
+    "story": "As a remote learner, I want to receive a reminder before a live study session, so that I can join on time.\n\nAcceptance Criteria:\n- Reminder is sent 15 minutes before the session starts.\n- The learner can turn reminders on or off.\n- The message includes the session title, date, and join link."
+  },
+  {
+    "id": "library-room-booking",
+    "title": "Library room booking",
+    "domain": "Public service",
+    "story": "As a library member, I want to reserve a study room online, so that I can plan my visit before arriving.\n\nAcceptance Criteria:\n- Available rooms can be filtered by date, time, and capacity.\n- The system prevents booking a room that is already reserved.\n- The member receives a confirmation message with the room, date, and time."
+  },
+  {
+    "id": "expense-receipt-upload",
+    "title": "Expense receipt upload",
+    "domain": "Business operations",
+    "story": "As a field employee, I want to upload a receipt for a travel expense, so that finance can review it without manual email attachments.\n\nAcceptance Criteria:\n- Accepted files are PDF, PNG, or JPG under 5 MB.\n- Missing amount, date, or category blocks submission with a clear error.\n- Submitted receipts appear in the review queue within 10 seconds."
+  },
+  {
+    "id": "appointment-precheck",
+    "title": "Appointment pre-check",
+    "domain": "Healthcare workflow",
+    "story": "As a clinic receptionist, I want patients to complete a pre-check form before arrival, so that appointment intake is faster.\n\nAcceptance Criteria:\n- Required fields are name, appointment code, contact phone, and accessibility needs.\n- The form validates phone format before submission.\n- Staff can see whether the pre-check is complete or pending."
+  }
+]

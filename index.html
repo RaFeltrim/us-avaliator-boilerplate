@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Offline multi-agent demo that evaluates fictional user stories and generates Gherkin scenarios."
+    />
+    <title>us-avaliator | Offline User Story QA Agents</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Offline QA workspace</p>
+          <h1>us-avaliator</h1>
+        </div>
+        <p class="topbar-note">Deterministic local agents. No API calls.</p>
+      </header>
+
+      <main class="workspace">
+        <section class="story-panel" aria-labelledby="story-title">
+          <div class="section-heading">
+            <p class="eyebrow">Input</p>
+            <h2 id="story-title">Fictional user story</h2>
+          </div>
+
+          <label class="field-label" for="story-select">Example library</label>
+          <select id="story-select" class="select-input"></select>
+
+          <label class="field-label" for="story-input">Edit story and acceptance criteria</label>
+          <textarea
+            id="story-input"
+            class="story-input"
+            spellcheck="true"
+            aria-describedby="input-help"
+          ></textarea>
+          <p id="input-help" class="hint">
+            Use a classic format: As a..., I want..., so that... Add acceptance criteria as bullets.
+          </p>
+
+          <div class="actions">
+            <button id="generate-btn" class="primary-btn" type="button">Generate scenarios</button>
+            <button id="copy-btn" class="secondary-btn" type="button" disabled>Copy Gherkin</button>
+          </div>
+        </section>
+
+        <section class="pipeline-panel" aria-labelledby="pipeline-title">
+          <div class="pipeline-header">
+            <div>
+              <p class="eyebrow">Agent trace</p>
+              <h2 id="pipeline-title">Evaluation pipeline</h2>
+            </div>
+            <div id="run-status" class="run-status" aria-live="polite">Ready</div>
+          </div>
+
+          <ol id="trace-list" class="trace-list" aria-label="Execution trace"></ol>
+
+          <div id="agent-output" class="agent-output" aria-live="polite">
+            <div class="empty-state">
+              <p class="empty-kicker">Waiting for input</p>
+              <p>Choose or edit a fictional story, then run the local agents.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <template id="agent-step-template">
+      <article class="agent-step">
+        <div class="agent-step-header">
+          <div>
+            <p class="agent-role"></p>
+            <h3></h3>
+          </div>
+          <span class="agent-status">done</span>
+        </div>
+        <div class="agent-body"></div>
+      </article>
+    </template>
+
+    <script src="./src/main.js" type="module"></script>
+  </body>
+</html>
