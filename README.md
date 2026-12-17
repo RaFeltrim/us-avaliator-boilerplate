@@ -1,3 +1,5 @@
+> **Status (2026-12-17):** demo/boilerplate offline de portfólio. **Mock:** os "agentes" são funções locais determinísticas (mock, sem LLM) e os exemplos são fictícios — sem chamadas reais de API, sem dados de cliente. Licença MIT já existente.
+
 # us-avaliator
 
 Offline multi-agent demo for evaluating fictional User Stories and generating Gherkin scenarios.
