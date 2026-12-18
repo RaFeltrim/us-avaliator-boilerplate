@@ -44,7 +44,9 @@ Stdlib-only schema check for the mock data in `data/user-stories.json`
 python -m unittest discover -s tests -v
 ```
 
-CI (`.github/workflows/ci.yml`) runs the same test on push/PR.
+CI workflow (`.github/workflows/ci.yml`, same test on push/PR) is pending
+application via the logged-in browser — the connector lacks workflows
+permission (403).
 
 ## Stack
 
