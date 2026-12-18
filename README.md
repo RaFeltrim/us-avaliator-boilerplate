@@ -35,6 +35,19 @@ If you run the command from inside this folder, open:
 http://localhost:8080/
 ```
 
+## Tests
+
+Stdlib-only schema check for the mock data in `data/user-stories.json`
+(see `data/README.md` — fictional examples, not real data):
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+CI workflow (`.github/workflows/ci.yml`, same test on push/PR) is pending
+application via the logged-in browser — the connector lacks workflows
+permission (403).
+
 ## Stack
 
 - Static HTML, CSS, and JavaScript.
@@ -97,7 +110,12 @@ us-avaliator/
     main.js
     styles.css
   data/
+    README.md
     user-stories.json
+  tests/
+    test_user_stories_schema.py
+  .github/workflows/
+    ci.yml
   docs/
     PUBLISHING.md
     SANITIZATION.md
